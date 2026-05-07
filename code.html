@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>İzmir Vibe Finder | Mediterranean Luxury Discovery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#5e5f5d",
+                        "primary": "#262a1a",
+                        "background": "#fcf9f8",
+                        "tertiary": "#2a2822",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-dim": "#dcd9d9",
+                        "secondary-container": "#e0e0dd",
+                        "primary-container": "#3c402e",
+                        "surface-tint": "#5c604d",
+                        "secondary-fixed-dim": "#c7c6c4",
+                        "primary-fixed": "#e1e5cc",
+                        "on-primary-container": "#a8ac94",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#cac6bd",
+                        "on-secondary-fixed-variant": "#464745",
+                        "tertiary-fixed": "#e7e2d8",
+                        "on-tertiary-fixed": "#1d1c16",
+                        "tertiary-container": "#403e37",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#313030",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#1a1c1a",
+                        "on-primary-fixed": "#191d0e",
+                        "on-secondary-container": "#626361",
+                        "outline-variant": "#c7c7bc",
+                        "surface-container-low": "#f6f3f2",
+                        "inverse-primary": "#c5c9b0",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#ada9a0",
+                        "on-primary-fixed-variant": "#454936",
+                        "surface-variant": "#e5e2e1",
+                        "secondary-fixed": "#e3e2e0",
+                        "outline": "#77786e",
+                        "on-background": "#1c1b1b",
+                        "surface": "#fcf9f8",
+                        "primary-fixed-dim": "#c5c9b0",
+                        "surface-bright": "#fcf9f8",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-high": "#eae7e7",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#46473f",
+                        "surface-container": "#f0eded",
+                        "on-tertiary-fixed-variant": "#494740"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding": "120px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "card-padding": "40px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["EB Garamond", "serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display-xl": ["EB Garamond", "serif"],
+                        "headline-md": ["EB Garamond", "serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "display-xl": ["84px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 50px rgba(60, 64, 46, 0.08);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(38, 42, 26, 0.4), rgba(38, 42, 26, 0.1));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-primary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-white/10 shadow-sm">
+<nav class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md font-medium text-primary tracking-tight">İzmir Vibe Finder</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Discover</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Vibes</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">Experiences</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">About</a>
+</div>
+<button class="bg-primary text-on-secondary px-8 py-3 rounded-full font-label-caps text-label-caps hover:opacity-80 active:scale-95 transition-all duration-300">
+                Plan Trip
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Izmir Sunset" class="w-full h-full object-cover" data-alt="A cinematic, panoramic view of an İzmir sunset over the Aegean Sea. The sky is a gradient of soft peach, warm gold, and hazy lavender. The Mediterranean coastline is visible with calm, shimmering turquoise waters. The overall aesthetic is high-end editorial, with soft lighting and a serene, luxurious atmosphere that perfectly captures the slow-living Turkish coast philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkKSVa1dXuhrFY3AHWcXwX1_1YmId5G2jscZnm0Y7fyJlgmLt6UiQGNEERtt9EcFtzKuoJfIHHYXekdjtXbgd01FMyN4cIzdDOqCljlVHwmUgHvNC9-2jjih9dMAzhvjeXbMxOGwfusLNUtilV7MvfpP9mXkmdu-7fv9h_wnZ_wCoH1XXHj95_dq4wnGEmU91Ui2GWJFdDDyoxTv88W78zdRhbQ4ljqhOF-oPYW_dO_Z97ktEa3jAoKkglcHjeqGNVdZmPeDFlOlg"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-gutter max-w-4xl mx-auto">
+<span class="font-label-caps text-label-caps text-primary-fixed tracking-[0.3em] mb-6 block uppercase">Curation &amp; Heritage</span>
+<h1 class="font-display-xl text-display-xl text-white mb-8">Find Your İzmir Vibe Today</h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    A curated digital odyssey through the pearl of the Aegean. Discover the hidden rhythms, artisan corners, and cinematic landscapes of İzmir through a lens of contemporary luxury.
+                </p>
+<a class="inline-block bg-primary text-on-secondary px-12 py-5 rounded-full font-label-caps text-label-caps hover:opacity-90 active:scale-95 transition-all duration-300 shadow-xl" href="#quiz">
+                    Start Exploring
+                </a>
+</div>
+</section>
+<!-- Interactive Quiz Section -->
+<section class="py-section-padding px-gutter bg-background" id="quiz">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">Personalized Discovery</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8 leading-tight">Identify Your <br/>Aegean Frequency</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-12">
+                            The rhythm of the city changes with the tides. Answer these five curated questions to reveal the neighborhood that aligns with your current state of being.
+                        </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="waves">waves</span>
+<span class="font-body-md text-body-md">Curated Waterfront Experiences</span>
+</div>
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-body-md text-body-md">Artisan Cultural Mapping</span>
+</div>
+</div>
+</div>
+<div class="glass-panel p-card-padding rounded-xl relative">
+<div class="flex justify-between items-center mb-10">
+<span class="font-label-caps text-label-caps text-outline">Question 01 of 05</span>
+<div class="h-1 w-24 bg-outline-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/5"></div>
+</div>
+</div>
+<div class="space-y-8">
+<h3 class="font-headline-md text-headline-md text-primary">Do you want a sea view?</h3>
+<div class="grid gap-4">
+<button class="group flex items-center justify-between p-6 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary-fixed/30 transition-all duration-300 text-left">
+<span class="font-body-lg text-body-lg text-primary">Constant horizon of blue</span>
+<span class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="group flex items-center justify-between p-6 rounded-lg border border-outline-variant hover:border-primary hover:bg-primary-fixed/30 transition-all duration-300 text-left">
+<span class="font-body-lg text-body-lg text-primary">Hidden cobblestone streets</span>
+<span class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Progress Dots -->
+<div class="mt-12 flex justify-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recommendation Result Section -->
+<section class="py-section-padding bg-surface-container-low overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-20">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block uppercase">The Revelation</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Your Recommended Vibe</h2>
+</div>
+<div class="relative group">
+<div class="grid grid-cols-1 md:grid-cols-12 items-stretch min-h-[600px] rounded-xl overflow-hidden shadow-2xl">
+<!-- Result Image -->
+<div class="md:col-span-7 relative h-80 md:h-auto">
+<img alt="Urla Gastronomy District" class="w-full h-full object-cover" data-alt="A high-end editorial photograph of a historic, upscale neighborhood in Izmir. Elegant Mediterranean architecture with white stone walls and ornate wrought-iron balconies. Sun-drenched streets lined with boutique cafes and lush greenery. The lighting is bright and airy, reflecting a sophisticated, peaceful atmosphere with a warm, Mediterranean color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHWq8LC9pj1zEsimRQOQ0WiQMkfLB3YdaKhMihIjFsQdIPmeRI8I9TZYy7TDUEnCl0EZ_0TvpUNX9Z8Zj_DsARbDRJYsD-0n-xyGInQnBXRRweM9YJCTBShU9nqKBr1NTB3O5p3D8uUt-p5UtQ32SjtC2acWdgBhLi636tJzKxX_Yg_ih7UUWq4XvjfJ-321x8RaALbQs9dHkHx5fZ-oQOIejRI7h8Li_qnKEtJQ6yd9mWwDYCD_c3ywx9DNpk4NIOZy7pZOK-OUI"/>
+</div>
+<!-- Result Card Content -->
+<div class="md:col-span-5 bg-white p-card-padding flex flex-col justify-center border-l border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-primary-container mb-4 block">The Artisanal Escape</span>
+<h3 class="font-display-xl text-[64px] text-primary mb-6">Urla</h3>
+<p class="font-body-lg text-body-lg text-secondary mb-10 leading-relaxed">
+                                A tapestry of olive groves and vineyards, Urla offers a sophisticated retreat for the culinary soul. Here, slow living isn't just a concept—it's the only way of life.
+                            </p>
+<div class="grid grid-cols-2 gap-6 mb-12 border-y border-outline-variant/30 py-8">
+<div>
+<span class="font-label-caps text-[10px] text-outline block mb-1">ATMOSPHERE</span>
+<span class="font-body-md text-primary">Serene &amp; Refined</span>
+</div>
+<div>
+<span class="font-label-caps text-[10px] text-outline block mb-1">BEST FOR</span>
+<span class="font-body-md text-primary">Gastronomy</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex-1 bg-primary text-on-secondary px-6 py-4 rounded-full font-label-caps text-label-caps hover:opacity-90 transition-all active:scale-95">
+                                    Explore Urla
+                                </button>
+<button class="flex-1 border border-primary text-primary px-6 py-4 rounded-full font-label-caps text-label-caps hover:bg-primary hover:text-white transition-all active:scale-95">
+                                    Find Another Vibe
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Editorial CTA -->
+<section class="py-section-padding px-gutter bg-white text-center">
+<div class="max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-4xl text-primary mb-8" data-icon="auto_stories">auto_stories</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">The Aegean Journal</h2>
+<p class="font-body-lg text-body-lg text-secondary mb-10">
+                    Subscribe to our seasonal editorial for curated insights into the most exclusive experiences across the Turkish coast.
+                </p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-1 bg-surface-container-low border-none rounded-full px-6 py-4 focus:ring-1 focus:ring-primary font-body-md" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-white px-8 py-4 rounded-full font-label-caps text-label-caps hover:opacity-90 transition-all">Join</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding bg-surface-container-low border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-start px-gutter max-w-container-max mx-auto gap-16">
+<div class="max-w-sm">
+<div class="font-headline-md text-headline-md text-primary mb-6">İzmir Vibe Finder</div>
+<p class="font-body-md text-body-md text-secondary opacity-70 leading-relaxed">
+                    A premium digital concierge service dedicated to uncovering the sophisticated soul of the Mediterranean coast.
+                </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary font-bold">Discover</span>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Curated Neighborhoods</a>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Artisan Guide</a>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Luxury Stays</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary font-bold">Company</span>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">About Us</a>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Contact Us</a>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Press Kit</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary font-bold">Legal</span>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-secondary opacity-70 hover:text-primary transition-colors duration-300" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-caps text-[11px] text-secondary opacity-50 uppercase tracking-widest">
+                © 2024 İzmir Vibe Finder. A Mediterranean Luxury Experience.
+            </p>
+<div class="flex gap-6">
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="language">language</span></a>
+<a class="text-secondary hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+</div>
+</div>
+</footer>
+</body></html>
